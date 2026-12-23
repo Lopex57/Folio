@@ -1,0 +1,14 @@
+nome: clima-sp
+ordem: 2
+status: produção
+descricao: Coleta medições horárias de estações meteorológicas de São Paulo, padroniza unidades e preenche lacunas por interpolação.
+extracao: API pública de clima
+transformacao: pandas · interpolação
+carga: BigQuery
+agenda: 0 * * * *
+volume: ~2,1 mil linhas/hora
+tecnologias:
+  - python
+  - bigquery
+  - gcp
+exemplo: sim
