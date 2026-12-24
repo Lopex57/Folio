@@ -1,0 +1,14 @@
+nome: financas-pessoais
+ordem: 3
+status: em construção
+descricao: Recebe gastos escritos em linguagem natural, estrutura categoria, valor e data, e grava tudo para gerar resumos mensais.
+extracao: chat (texto livre)
+transformacao: LLM · validação de schema
+carga: PostgreSQL (Supabase)
+agenda: sob demanda
+volume: "—"
+tecnologias:
+  - python
+  - mcp
+  - postgres
+exemplo: sim

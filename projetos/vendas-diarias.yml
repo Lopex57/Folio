@@ -1,0 +1,14 @@
+nome: vendas-diarias
+ordem: 1
+status: produção
+descricao: Consolida as vendas de três lojas virtuais em uma única tabela analítica, com conversão de moeda e remoção de pedidos duplicados.
+extracao: API REST · CSV no S3
+transformacao: pandas · dedup · câmbio
+carga: PostgreSQL (Supabase)
+agenda: 0 6 * * *
+volume: ~48 mil linhas/dia
+tecnologias:
+  - python
+  - airflow
+  - postgres
+exemplo: sim

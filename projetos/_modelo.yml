@@ -1,0 +1,26 @@
+# MODELO: copie este conteúdo para um arquivo novo nesta pasta,
+# com um nome como "meu-projeto.yml". Este arquivo não aparece no site.
+#
+# Se um texto tiver dois-pontos seguidos de espaço (": ") ou " #",
+# coloque o texto inteiro entre aspas.
+
+# --- obrigatórios ---
+nome: meu-projeto
+status: em construção            # produção, concluído ou em construção
+descricao: O que o projeto faz, em uma ou duas frases.
+extracao: de onde vêm os dados
+transformacao: o que é feito com eles
+carga: para onde eles vão
+tecnologias:
+  - python
+  - postgres
+
+# --- opcionais: apague o # do começo da linha para usar ---
+# ordem: 1                       # posição na lista (1 aparece primeiro)
+# agenda: 0 6 * * *
+# volume: ~10 mil linhas/dia
+# codigo: https://github.com/Lopex57/meu-projeto
+# videos:
+#   - titulo: Decisões de arquitetura
+#     endereco: https://youtu.be/CODIGO_DO_VIDEO
+# exemplo: sim                   # mostra a etiqueta "exemplo"
