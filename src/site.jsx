@@ -216,11 +216,11 @@ function Projetos() {
     <section id="projetos">
       <Linha cmd={filtro === "todos" ? "ls projetos/" : `ls projetos/ | grep ${filtro}`} />
       <Rv as="h2">projetos<small>{lista.length} {lista.length === 1 ? "pipeline" : "pipelines"}</small></Rv>
-      <Rv className="filters" role="group" aria-label="Filtrar por tecnologia">
+      {PROJETOS.length > 0 && <Rv className="filters" role="group" aria-label="Filtrar por tecnologia">
         {tags.map(t => (
           <button key={t} id={"f-" + t} aria-pressed={filtro === t} onClick={() => setFiltro(t)}>{t}</button>
         ))}
-      </Rv>
+      </Rv>}
       <div className="projects">
         {lista.length ? lista.map(p => <Projeto key={p.nome} p={p} />) : <p className="empty">nenhum projeto publicado ainda.</p>}
       </div>
